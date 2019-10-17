@@ -4,3 +4,4 @@ Las funciones que usaremos principalmente para elaborar el sistema para el regis
 3. buscarRegistroCola();
 4. mostarRegistroCola();
 5. actualizarRegistroCola();
+6. rellenarRegistrocola();
