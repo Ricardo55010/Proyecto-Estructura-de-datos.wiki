@@ -2,6 +2,7 @@ Las funciones que usaremos principalmente para elaborar el sistema para el regis
 
 Para cita.c:
 
+
 1. agregarRegistroCola();
 2. eliminarRegistroCola();
 3. buscarRegistroCola();
@@ -10,6 +11,7 @@ Para cita.c:
 6. rellenarRegistrocola();
 
 Para menú.c:
+
 
 1. selecionarOpcionMenu();
 2. mostrar_menu();
