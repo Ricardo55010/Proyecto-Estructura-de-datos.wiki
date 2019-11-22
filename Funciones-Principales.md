@@ -9,9 +9,20 @@ Para cita.c:
 4. mostarRegistroCola();
 5. actualizarRegistroCola();
 6. rellenarRegistrocola();
+7. calcularLongitudCaracter();
 
 Para menú.c:
 
 
-1. selecionarOpcionMenu();
-2. mostrar_menu();
+1. mostrarAvisos ();
+2. agregarRegistroCola ();
+3. actualizarRegistroCola ();
+4. buscarRegistroCola ();
+5. mostrarRegistroSolo ();
+6. mostrarRegistroSolo1 ();
+7. mostrarRegistroSolo2 ();
+8. eliminarRegistroCola ();
+9. atenderCita ();
+10. mostrarRegistrosDia ();
+11. rellenarCola ();
+12. calcularLongitudCaracter ();
